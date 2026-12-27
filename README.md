@@ -8,3 +8,10 @@ This program contains implementation of :
 2) Conditional entropy .
 3) Mutual Information .
 4) Information gain .
+
+
+## Example
+
+Entropy of a two-class dataset, calculated with the `entropy` function in the notebook. It peaks when the classes are evenly split.
+
+![Entropy curve](docs/images/entropy.png)
